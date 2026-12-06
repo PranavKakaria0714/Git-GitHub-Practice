@@ -9,3 +9,5 @@ print("I am learning Git and GitHub!")
 print("This code is running on my feature branch!")
 
 print("This change was made directly on GitHub!")
+
+print("Learning Git Fetch now!")
