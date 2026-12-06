@@ -1,6 +1,6 @@
 name = "Pranav"
 
-print("Hello from VS Code!")
+print("Hello from GitHub!")
 print("My name is", name)
 print("Git and GitHub are working perfectly!")
 
